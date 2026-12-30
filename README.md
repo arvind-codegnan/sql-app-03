@@ -9,8 +9,6 @@ This pack contains 10 standalone-table exercises. Each table uses only the follo
 - `DECIMAL`
 - `DATE`
 
-No SQL constraints are used.
-
 ## Rules
 
 1. Use only the datatypes mentioned above.
