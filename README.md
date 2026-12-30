@@ -1,6 +1,6 @@
 # CDG-HYD-DA-026
 
-## SQL Exercises ON modifying the structure of existing tables using the `ALTER TABLE` statement.
+## SQL Exercises on modifying the structure of existing tables using the `ALTER TABLE` statement.
 
 This pack contains 10 standalone-table exercises. Each table uses only the following MySQL data types:
 
