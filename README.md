@@ -390,7 +390,7 @@ An e-commerce company maintains order information in an `orders` table. The comp
 
 # Submission Checklist
 
-For every exercise, submit:
+For every exercise, verify:
 
 1. The SQL statement used for each alteration.
 2. The output of `DESC table_name` before alterations.
