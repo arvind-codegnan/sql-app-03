@@ -18,21 +18,7 @@ No SQL constraints are used.
 3. Do not use `PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`, `NOT NULL`, `DEFAULT` or `AUTO_INCREMENT`.
 4. Do not delete or recreate tables to achieve the required changes. Use `ALTER TABLE`.
 5. Execute `DESC table_name` or `DESCRIBE table_name` after every alteration to verify the structure.
-6. Assume that the tables already exist with the initial structures provided below.
-
-## Recommended Order for Every Use Case
-
-1. Read the scenario and column requirements.
-2. Write and execute the `CREATE TABLE` statement.
-3. Inspect the table structure using `DESCRIBE`.
-4. Use `SHOW CREATE TABLE` and verify the table definition.
-5. Complete the single-row INSERT exercises.
-6. Complete the multi-row INSERT exercises.
-7. Retrieve the inserted records using `SELECT *`.
-8. Complete the UPDATE exercises.
-9. Verify the updated records using SELECT statements.
-10. Complete the DELETE exercises.
-11. Verify the final contents of the table.
+6. Assume that the tables already exist with the initial structures provided below and data from previous exercises.
 
 ---
 
